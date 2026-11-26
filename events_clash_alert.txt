@@ -1,0 +1,18 @@
+# Clash Upgrade Alerts - Remote Events
+# Add as many events as you want below, separated by ---
+# Date/Time format: yyyy-MM-dd HH:mm (24-hour IST) or dd/MM/yyyy hh:mm a
+# Start Date is optional: omit it if the event only has an End Date.
+
+Event Name: Snackable Unit Event
+Description: Mass Hog Rider squads
+Start Date: 2026-11-26 13:30
+End Date: 2026-11-27 13:30
+---
+Event Name: Fully Forged Challenge
+Description: New Town Hall 19 challenge
+Start Date: 2026-11-24 13:30
+End Date: 2026-12-01 13:20
+---
+Event Name: Clash of Clans New Update
+Description: New Town Hall going to be released
+End Date: 2026-12-02 15:30
