@@ -1,7 +1,7 @@
 1000008|DefenseBuilding|Cannon
 1000009|DefenseBuilding|Archer Tower
 1000013|DefenseBuilding|Mortar
-1000012|DefenseBuilding|Air Defenses
+1000012|DefenseBuilding|Air Defense
 1000011|DefenseBuilding|Wizard Tower
 1000028|DefenseBuilding|Air Sweeper
 1000032|DefenseBuilding|Bomb Tower
