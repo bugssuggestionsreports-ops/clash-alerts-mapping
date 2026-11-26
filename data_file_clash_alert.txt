@@ -1,0 +1,243 @@
+1000008|DefenseBuilding|Cannon
+1000009|DefenseBuilding|Archer Tower
+1000013|DefenseBuilding|Mortar
+1000012|DefenseBuilding|Air Defense
+1000011|DefenseBuilding|Wizard Tower
+1000028|DefenseBuilding|Air Sweeper
+1000032|DefenseBuilding|Bomb Tower
+1000021|DefenseBuilding|X-Bow
+1000027|DefenseBuilding|Inferno Tower
+1000019|DefenseBuilding|Hidden Tesla
+1000031|DefenseBuilding|Eagle Artillery
+1000067|DefenseBuilding|Scattershot
+1000015|DefenseBuilding|Builders Hut
+1000072|DefenseBuilding|Spell Tower
+1000077|DefenseBuilding|Monolith
+1000089|DefenseBuilding|Firespitter
+1000084|DefenseBuilding|Multi-Archer Tower
+1000085|DefenseBuilding|Ricochet Cannon
+1000079|DefenseBuilding|Multi-Gear Tower
+1000086|DefenceBuilding|Revenge Tower
+1000102|DefenceBuilding|Super Wizard tower
+1000107|DefenceBuilding|Spiky tower
+1000108|DefenceBuilding|Firecracker tower
+
+107000000|Guardians|Longshot
+107000008|Guardians|Logger
+107000001|Guardians|Smasher
+
+102000024|CraftedDefense|Roaster Hitpoint
+102000025|CraftedDefense|Roaster Damage
+102000026|CraftedDefense|Roaster Burst
+102000027|CraftedDefense|Air Bombs Hitpoint
+102000028|CraftedDefense|Air Bombs Damage
+102000032|CraftedDefense|Air Bombs cooldown
+102000030|CraftedDefense|Lava Launcher Hitpoint
+102000031|CraftedDefense|Lava Launcher Damage
+102000032|CraftedDefense|Lava Launcher Rage
+102000033|CraftedDefense|Hot Candle Hitpoints
+102000034|CraftedDefense|Hot Candle Damage
+102000035|CraftedDefense|Hot Candle Active Duration
+102000036|CraftedDefense|Hero Hunter Hitpoints
+102000037|CraftedDefense|Hero Hunter Damage
+102000038|CraftedDefense|Hero Hunter Poison Spell
+102000039|CraftedDefense|Cake-A-Pult Hitpoints
+102000040|CraftedDefense|Cake-A-Pult Damage Per Hit
+102000041|CraftedDefense|Cake-A-Pult Explosion Damage
+
+
+1000010|Wall|Wall
+
+12000000|Trap|Bomb
+12000001|Trap|Spring Trap
+12000002|Trap|Giant Bomb
+12000005|Trap|Air Bomb
+12000006|Trap|Seeking Air Mine
+12000008|Trap|Skeleton Trap
+12000016|Trap|Tornado Trap
+12000020|Trap|Giga Bomb
+
+1000004|ResourceBuilding|Gold Mine
+1000002|ResourceBuilding|Elixir Collector
+1000023|ResourceBuilding|Dark Elixir Drill
+
+1000005|StorageBuilding|Gold Storage
+1000003|StorageBuilding|Elixir Storage
+1000024|StorageBuilding|Dark Elixir Storage
+
+1000014|ArmyBuilding|Clan Castle
+1000000|ArmyBuilding|Army Camp
+1000006|ArmyBuilding|Barracks
+1000026|ArmyBuilding|Dark Barracks
+1000007|ArmyBuilding|Laboratory
+1000020|ArmyBuilding|Spell Factory
+1000071|ArmyBuilding|Hero Hall
+1000029|ArmyBuilding|Dark Spell Factory
+1000070|ArmyBuilding|Blacksmith
+1000059|ArmyBuilding|Workshop
+1000068|ArmyBuilding|Pet House
+1000106|DefenceBuilding|Squad Barracks
+
+1000001|TownHall|Town Hall
+
+28000000|Hero|Barbarian King
+28000001|Hero|Archer Queen
+28000002|Hero|Grand Warden
+28000004|Hero|Royal Champion
+28000006|Hero|Minion Prince
+28000007|Hero|Dragon Duke
+
+73000000|Pet|L.A.S.S.I
+73000001|Pet|Electro Owl 
+73000002|Pet|Mighty Yak
+73000003|Pet|Unicorn
+73000004|Pet|Phoenix
+73000007|Pet|Poison Lizard
+73000008|Pet|Diggy
+73000009|Pet|Frosty
+73000010|Pet|Spirit Fox
+73000011|Pet|Angry Jelly
+73000016|Pet|Sneezy
+73000017|Pet|Greedy Raven
+
+4000051|SiegeMachine|Wall Wrecker
+4000052|SiegeMachine|Battle Blimp
+4000062|SiegeMachine|Stone Slammer
+4000075|SiegeMachine|Siege Barracks
+4000087|SiegeMachine|Log Launcher
+4000091|SiegeMachine|Flame Flinger
+4000092|SiegeMachine|Battle Drill
+4000135|SiegeMachine|Troop Launcher
+4000188|SiegeMachine|Sky Wagon
+
+4000000|Troop|Barbarian
+4000001|Troop|Archer
+4000002|Troop|Goblin
+4000003|Troop|Giant
+4000004|Troop|Wall Breaker
+4000005|Troop|Balloon
+4000006|Troop|Wizard
+4000007|Troop|Healer
+4000008|Troop|Dragon
+4000009|Troop|P.E.K.K.A
+4000010|Troop|Minion
+4000011|Troop|Hog Rider
+4000012|Troop|Valkyrie
+4000013|Troop|Golem
+4000015|Troop|Witch
+4000017|Troop|Lava Hound
+4000022|Troop|Bowler
+4000023|Troop|Baby Dragon
+4000024|Troop|Miner
+4000053|Troop|Yeti
+4000058|Troop|Ice Golem
+4000059|Troop|Electro Dragon
+4000065|Troop|Dragon Rider
+4000082|Troop|Headhunter
+4000095|Troop|Electro Titan
+4000097|Troop|Apprentice Warden
+4000110|Troop|Root Rider
+4000123|Troop|Druid
+4000132|Troop|Thrower
+4000150|Troop|Furnace
+4000177|Troop|Meteor Golem
+4000109|Troop|Ruin Witch
+4000195|Troop|Barch squad
+4000196|Troop|Giant Wizard squad
+4000197|Troop|Wall breaker squad
+4000198|Troop|Minion squad
+4000199|Troop|Balloon squad
+4000200|Troop|Golem witch squad
+4000201|Troop|Hog rider squad
+4000202|Troop|Miner squad
+4000203|Troop|Healer squad
+4000204|Troop|PEKKA Titan squad
+4000205|Troop|Dragons squad
+4000206|Troop|Baby dragon squad
+
+
+26000000|Spell|Lightning Spell
+26000001|Spell|Healing Spell
+26000002|Spell|Rage Spell
+26000003|Spell|Jump Spell
+26000005|Spell|Freeze Spell
+26000009|Spell|Poison Spell
+26000010|Spell|Earthquake Spell
+26000011|Spell|Haste Spell
+26000016|Spell|Clone Spell
+26000017|Spell|Skeleton Spell
+26000028|Spell|Bat Spell
+26000035|Spell|Invisibility Spell
+26000053|Spell|Recall Spell
+26000070|Spell|Overgrowth Spell
+26000098|Spell|Revive Spell
+26000109|Spell|Ice Block Spell
+26000123|Spell|Angry spell
+26000120|Spell|Totem spell
+26000153|Spell|Heroic spell
+
+93000000|helpers|Builder's Apprentice
+93000001|helpers|Lab Assistant
+93000002|helpers|Alchemist
+93000003|helpers|Prospector
+
+# =========================
+# Builder Base
+# =========================
+
+28000003|BuilderBaseHero|Battle Machine [BB]
+28000005|BuilderBaseHero|Battle Copter [BB]
+
+4000031|BuilderBaseTroop|Raged Barbarian
+4000032|BuilderBaseTroop|Sneaky Archer
+4000033|BuilderBaseTroop|Beta Minion
+4000034|BuilderBaseTroop|Boxer Giant
+4000035|BuilderBaseTroop|Bomber
+4000036|BuilderBaseTroop|Power P.E.K.K.A
+4000037|BuilderBaseTroop|Cannon Cart
+4000038|BuilderBaseTroop|Drop Ship
+4000041|BuilderBaseTroop|Baby Dragon
+4000042|BuilderBaseTroop|Night Witch
+4000070|BuilderBaseTroop|Hog Glider
+4000106|BuilderBaseTroop|Electrofire Wizard
+
+1000054|BuilderBaseDefenseBuilding|Cannon [BB]
+1000038|BuilderBaseDefenseBuilding|Double Cannon [BB]
+1000040|BuilderBaseDefenseBuilding|Archer Tower [BB]
+1000041|BuilderBaseDefenseBuilding|Crusher [BB]
+1000042|BuilderBaseDefenseBuilding|Firecrackers [BB]
+1000043|BuilderBaseDefenseBuilding|Guard Post [BB]
+1000038|BuilderBaseDefenseBuilding|Air Bombs [BB]
+1000045|BuilderBaseDefenseBuilding|Multi Mortar [BB]
+1070008|BuilderBaseDefenseBuilding|Roaster [BB]
+1000046|BuilderBaseDefenseBuilding|Hidden Tesla [BB]
+1000047|BuilderBaseDefenseBuilding|Giant Cannon [BB]
+1000048|BuilderBaseDefenseBuilding|Mega Tesla [BB]
+1000049|BuilderBaseDefenseBuilding|Lava Launcher [BB]
+1000081|BuilderBaseDefenseBuilding|X-Bow [BB]
+1000063|BuilderBaseDefenseBuilding|O.T.T.O's Outpost [BB]
+1000052|BuilderBaseDefenseBuilding|Healing Hut [BB]
+
+12000011|BuilderBaseTrap|Push Trap [BB]
+12000012|BuilderBaseTrap|Spring Trap [BB]
+12000013|BuilderBaseTrap|Mine [BB]
+12000014|BuilderBaseTrap|Mega Mine [BB]
+
+1000034|BuilderBaseArmyBuilding|Builder Hall [BB]
+1000036|BuilderBaseArmyBuilding|Builder Barracks [BB]
+1000053|BuilderBaseArmyBuilding|Star Laboratory [BB]
+1000054|BuilderBaseArmyBuilding|Battle Machine Altar [BB]
+1000055|BuilderBaseArmyBuilding|Battle Copter Altar [BB]
+1000056|BuilderBaseArmyBuilding|Army Camp [BB]
+1000057|BuilderBaseArmyBuilding|Reinforcement Camp [BB]
+1000058|BuilderBaseArmyBuilding|B.O.B Control [BB]
+
+1000037|BuilderBaseResourceBuilding|Gold Mine [BB]
+1000035|BuilderBaseResourceBuilding|Elixir Collector [BB]
+1000060|BuilderBaseResourceBuilding|Gem Mine [BB]
+1000039|BuilderBaseResourceBuilding|Clock Tower [BB]
+
+1000062|BuilderBaseStorageBuilding|Gold Storage [BB]
+1000063|BuilderBaseStorageBuilding|Elixir Storage [BB]
+
+1000064|BuilderBaseWall|Wall [BB]
