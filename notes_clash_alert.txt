@@ -2,12 +2,5 @@
 # Add any announcement or note below. Lines starting with # or // are ignored.
 # When non-empty, this note appears in the app's Notes drawer and triggers a push notification.
 # Leave empty (only comments) when no note is hosted.
-asdfadfffffffdfgdg
-asdffffffffffdfgdfg
-dfgdfgdfgffffffffdfgd
-dfgdfgdfgddfgdfgdfgdfg
-dfgdfgdfgffffffdfgdfg
-dfgdfgdfgdfgdf
-dfgdfg
-dfgdfgdfgdfg
-dffffffffffffffffffffffffffffffffffffffffffffff
+
+GitHub is a proprietary developer platform that allows developers to create, store, manage, and share their code. It uses Git to provide distributed version control, and GitHub itself provides access control, bug tracking, software feature requests, task management, continuous integration, and wikis for every project.GitHub is a proprietary developer platform that allows developers to create, store, manage, and share their code. It uses Git to provide distributed version control, and GitHub itself provides access control, bug tracking, software feature requests, task management, continuous integration, and wikis for every project.
