@@ -3,4 +3,4 @@
 # When non-empty, this note appears in the app's Notes drawer and triggers a push notification.
 # Leave empty (only comments) when no note is hosted.
 
-CoC is under maintenance
+CoC is under maintenance.......sdfad...............asdfasdfa.................... ................asdfadf........ ...................................................... ..............................adsfa
