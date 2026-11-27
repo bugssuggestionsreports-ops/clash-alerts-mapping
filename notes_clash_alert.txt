@@ -2,3 +2,5 @@
 # Add any announcement or note below. Lines starting with # or // are ignored.
 # When non-empty, this note appears in the app's Notes drawer and triggers a push notification.
 # Leave empty (only comments) when no note is hosted.
+asdfadf
+asdf
